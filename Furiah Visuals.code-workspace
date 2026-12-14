@@ -1,0 +1,13 @@
+{
+  "folders": [
+    {
+      "name": "furiahvisuals",
+      "path": "furiahvisuals"
+    }
+  ],
+  "settings": {
+    "java.import.gradle.enabled": true,
+    "java.import.gradle.wrapper.enabled": true,
+    "java.configuration.updateBuildConfiguration": "automatic"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "package": "meowtils.furiahvisuals.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "client": [
+    "MinecraftMixin",
+    "EntityRendererMixin",
+    "RenderGlobalMixin",
+    "EntityPlayerMixin",
+    "EntityLivingBaseMixin",
+    "NetHandlerPlayClientMixin",
+    "GuiScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

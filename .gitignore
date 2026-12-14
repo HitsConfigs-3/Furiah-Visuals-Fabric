@@ -1,0 +1,8 @@
+.gradle/
+build/
+run/
+*.iml
+.idea/
+
+# local editor/agent config (contains API keys)
+opencode.json

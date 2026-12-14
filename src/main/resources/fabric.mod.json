@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "furiahsvisuals",
+  "version": "${version}",
+  "name": "Furiah's Visuals",
+  "description": "High-end client-side visual effects for Minecraft 1.8.9 on Fabric/Ornithe (OneClient).",
+  "authors": [
+    "Furiah",
+    "4everdies"
+  ],
+  "contact": {
+    "homepage": "https://github.com/4everdies/furiahvisuals",
+    "sources": "https://github.com/4everdies/furiahvisuals"
+  },
+  "license": "ARR",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "meowtils.furiahvisuals.standalone.FuriahVisualsMod"
+    ]
+  },
+  "mixins": [
+    "furiahsvisuals.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.14.0",
+    "minecraft": "1.8.9",
+    "java": ">=8"
+  }
+}

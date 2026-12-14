@@ -1,0 +1,17 @@
+{
+  "java.import.gradle.enabled": true,
+  "java.import.gradle.wrapper.enabled": true,
+  "java.configuration.updateBuildConfiguration": "automatic",
+  "java.eclipse.downloadSources": true,
+  "gradle.nestedProjects": true,
+  "search.exclude": {
+    "**/build": true,
+    "**/.gradle": true,
+    "run": true
+  },
+  "files.watcherExclude": {
+    "**/build/**": true,
+    "**/.gradle/**": true,
+    "run/**": true
+  }
+}
